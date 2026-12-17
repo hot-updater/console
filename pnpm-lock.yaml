@@ -5,18 +5,18 @@ settings:
   excludeLinksFromLockfile: false
 
 patchedDependencies:
-  '@hot-updater/console@1.1.26': ca5a88dcea3980c3c216f66f36b713f00411894f546755d44a030e5c41473475
+  '@hot-updater/console@1.2.7': ca5a88dcea3980c3c216f66f36b713f00411894f546755d44a030e5c41473475
 
 importers:
 
   .:
     dependencies:
       '@hot-updater/console':
-        specifier: 1.1.26
-        version: 1.1.26(patch_hash=ca5a88dcea3980c3c216f66f36b713f00411894f546755d44a030e5c41473475)(@hot-updater/cli-tools@1.1.26(kysely@0.29.3))(@neodrag/core@3.0.0-next.11)(@tanstack/query-core@5.104.0)(@tanstack/router-core@1.171.37)(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(chokidar@5.0.0)(csstype@3.2.3)(dotenv@17.4.2)(esbuild@0.28.1)(jiti@2.7.0)(kysely@0.29.3)(react-dom@19.2.7(react@19.2.7))(react-is@19.2.8)(react@19.2.7)(redux@5.0.1)(rolldown@1.1.4)(solid-js@1.9.15)(typescript@6.0.3)(vite@8.0.8(@types/node@25.9.4)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.0))(wrangler@4.129.0)
+        specifier: 1.2.7
+        version: 1.2.7(patch_hash=ca5a88dcea3980c3c216f66f36b713f00411894f546755d44a030e5c41473475)(@hot-updater/cli-tools@1.2.7(kysely@0.29.3))(@neodrag/core@3.0.0-next.11)(@tanstack/query-core@5.104.0)(@tanstack/router-core@1.171.37)(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(chokidar@5.0.0)(csstype@3.2.3)(dotenv@17.4.2)(esbuild@0.28.1)(jiti@2.7.0)(kysely@0.29.3)(react-dom@19.2.7(react@19.2.7))(react-is@19.2.8)(react@19.2.7)(redux@5.0.1)(rolldown@1.1.4)(solid-js@1.9.15)(typescript@6.0.3)(vite@8.0.8(@types/node@25.9.4)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.0))(wrangler@4.129.0)
       '@hot-updater/server':
-        specifier: 1.1.26
-        version: 1.1.26(kysely@0.29.3)
+        specifier: 1.2.7
+        version: 1.2.7(kysely@0.29.3)
       better-auth:
         specifier: ^1.6.23
         version: 1.6.23(@tanstack/react-start@1.169.1(esbuild@0.28.1)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(rolldown@1.1.4)(vite@8.0.8(@types/node@25.9.4)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.0)))(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(solid-js@1.9.15)(vitest@4.1.4(@types/node@25.9.4)(vite@8.0.8(@types/node@25.9.4)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.0)))
@@ -28,8 +28,8 @@ importers:
         version: 19.2.7(react@19.2.7)
     devDependencies:
       '@hot-updater/cloudflare':
-        specifier: 1.1.26
-        version: 1.1.26(kysely@0.29.3)
+        specifier: 1.2.7
+        version: 1.2.7(kysely@0.29.3)
       '@types/node':
         specifier: ^25.5.0
         version: 25.9.4
@@ -657,18 +657,18 @@ packages:
     peerDependencies:
       hono: ^4
 
-  '@hot-updater/bsdiff@1.1.26':
-    resolution: {integrity: sha512-o9k530HJ5TtztDoz3gUzAhXqMdJcbnhXtHpOf6iGqAIlkk9vU3HnKJ6SRYehhZYWywCA+dJWcXsvcqZHWzGUQg==}
+  '@hot-updater/bsdiff@1.2.7':
+    resolution: {integrity: sha512-Ts6aOxzdLZxo3YOsZPGeFwaA3Bq1Z4J31WSACtXxcKQVDGB2+T/Uvap1sL3eRBWp2ZiC/QhB5D0C/7YEVldgaA==}
 
-  '@hot-updater/cli-tools@1.1.26':
-    resolution: {integrity: sha512-2q5FMr7Vo/AIX91dEFR1e3h3wL50ZK3KUzR+g8yNnT97tOgP4Y0CHtQHKhxvWB+JP+st9456raXqdYrHYrKPXw==}
+  '@hot-updater/cli-tools@1.2.7':
+    resolution: {integrity: sha512-od29G9WKN8Yc2qeybDQD8NcrW99sCRSn85FSm1GcHlAtNUaEK9fna00ULYbdOgurWwUbF3EAqJgX6BnaIHojTg==}
     engines: {node: ^22.23.4 || ^24.22.1 || >=26.12.1}
 
-  '@hot-updater/cloudflare@1.1.26':
-    resolution: {integrity: sha512-zy2cRZwc84KE5fvk21a8aRD4cZjvigLXWS3FhdKAw29S7IIM60p2SQapYF0YemwEmRxAbdI4ifwzYh3opANjuA==}
+  '@hot-updater/cloudflare@1.2.7':
+    resolution: {integrity: sha512-TxTbUec5Xo57wYA85hbg74oukdCB3Deb3n3y4VHLBWpz5GNIhFs1xFU1XmtDR8TdobgnMMOsiyXT1b4Dp/WkNw==}
 
-  '@hot-updater/console@1.1.26':
-    resolution: {integrity: sha512-s6xPjjZUzeATM4aEQcBnXxWl0nYWvT5U0rdZVV5kcvUUNbL59K6M/NCIuGaKA+m6j4TPwM6dmbsQVomR5XsfFQ==}
+  '@hot-updater/console@1.2.7':
+    resolution: {integrity: sha512-4eB27wtkhIFmPXG23b2ksEmtgelcARZCqNIse4778BS05zGF7WE7orKU37C1OfQHJyM9S7jukBIonBf4Mc1xDA==}
     peerDependencies:
       '@hot-updater/cli-tools': '*'
       react: ^19.0.0
@@ -678,35 +678,35 @@ packages:
       '@hot-updater/cli-tools':
         optional: true
 
-  '@hot-updater/plugin-api-keys@1.1.26':
-    resolution: {integrity: sha512-IprNaNFWXoEpZTvAi+DOV/T+U83AcI0r54NIcKaWChzYqKmW9P8lYoU/k+ZYgsddQ0WXlRWypMxwcP2ylBxXnw==}
+  '@hot-updater/plugin-api-keys@1.2.7':
+    resolution: {integrity: sha512-WK1AU5kvPMKNltpnjwzYxfy84KkKRdlnFqDaDUKqABgBwjkXPZDHmLcQiMFR1YLYY3MyFqM8Q8OK4iYFusD0vw==}
     peerDependencies:
-      '@hot-updater/plugin-core': ^1.1.26
+      '@hot-updater/plugin-core': ^1.2.7
 
-  '@hot-updater/plugin-core@1.1.26':
-    resolution: {integrity: sha512-yyo0mTmsfMTF+LAKotr6b8zIQGFYAax/TK6rzgjRQKpOhtRSyyhWpd5GNTN7QgbDeqD5OPxPV+y8V4SeYEV3ZQ==}
+  '@hot-updater/plugin-core@1.2.7':
+    resolution: {integrity: sha512-ynLKLN4mphNkKwtAAjkBQVOIoHN+qMmzLCcLBUJbmdz6ienHwnIw0CF8kHnuEK7ToJUparvl5XJljmkgZZb67w==}
 
-  '@hot-updater/plugin-insights@1.1.26':
-    resolution: {integrity: sha512-Sv2d03AszpaIrPfPLv8bfM8iStaLa0C6LUEcwG1rbGm2lzqMJSGxtKri2jAA1pkW7G+nW8qMdBFrOqA40AQvYQ==}
+  '@hot-updater/plugin-insights@1.2.7':
+    resolution: {integrity: sha512-fwUdHUCXxRlmz9DMGBGnr44kgVrJyHYYSZQm1hppJMUh4CqBOy4z7EGaq1gni6I0ClKdY9Uef9JS7pThVSKRfQ==}
     peerDependencies:
-      '@hot-updater/plugin-core': ^1.1.26
+      '@hot-updater/plugin-core': ^1.2.7
     peerDependenciesMeta:
       '@hot-updater/plugin-core':
         optional: true
 
-  '@hot-updater/plugin-remote-config@1.1.26':
-    resolution: {integrity: sha512-KWgWCBW3iKCvS7dP2L54VjVuYD61VKy0nLlg6/oZ+1cyt/EB14Cth8W9FKEJ/9Q2d4IIFt5YCHmfelbQaU5UMA==}
+  '@hot-updater/plugin-remote-config@1.2.7':
+    resolution: {integrity: sha512-OzKwwRmHw1rkGV3AwtQGuZSvp0Vvx0VTNKMnZzYjxiygpU4vc4ibaYHnEOpNmObxl4bKR/54xN/UKhhV7S1TMQ==}
     peerDependencies:
-      '@hot-updater/plugin-core': ^1.1.26
+      '@hot-updater/plugin-core': ^1.2.7
     peerDependenciesMeta:
       '@hot-updater/plugin-core':
         optional: true
 
-  '@hot-updater/protocol@1.1.26':
-    resolution: {integrity: sha512-pmToS4NwgU/JOWzu4+hxeqG8leLTIyqJmFNQNXaaawMc5GPb2VYs7LhkKC2vX4WrqmQ2LOKWpeMng7Z94pbxXw==}
+  '@hot-updater/protocol@1.2.7':
+    resolution: {integrity: sha512-Q16+GihOMVpgrQVkKyri/+h6X/O2e4NWaWh3F/eiivjStvspDz3Ek5f7VKKgFxhzXjgvLHgK81Pt+xT+MfccCw==}
 
-  '@hot-updater/server@1.1.26':
-    resolution: {integrity: sha512-9X68pfnVvt6rsSDWO31fpIUY6URCQ2YvVOgSkEv/OuRVIAZtvHOd8oDECoyZcvN+lLTVOeSe0oXhDJqYV1Hxog==}
+  '@hot-updater/server@1.2.7':
+    resolution: {integrity: sha512-MA1HK5iop4S3Vp2KjHKttZ6VxxeVFXlundxyDJ+YDHb8rxbmJEngklKRWqfaGhu1kKhoh//5jK3APqC+jYtUfA==}
     peerDependencies:
       '@prisma/client': '*'
       drizzle-orm: '*'
@@ -722,8 +722,8 @@ packages:
       mongodb:
         optional: true
 
-  '@hot-updater/storage-s3@1.1.26':
-    resolution: {integrity: sha512-IthPWTed/s7SNs+uVM3/MNHmDsqnVS9rOpyEehoPA32wkurabmoK6x15Mp1Q7lj3HSOrbSj23lcVMebdYL+BdA==}
+  '@hot-updater/storage-s3@1.2.7':
+    resolution: {integrity: sha512-nZO37y1iHI2dYd4EnwNs5eunBajr/+4NcoirWFP+nI3wi8Emf7F7bd0Iyvsn9hYjXUtt/Zb8u3PQSI8wl0CvjA==}
 
   '@iarna/toml@2.2.5':
     resolution: {integrity: sha512-trnsAYxU3xnS1gPHPyU961coFyLkh4gAD/0zQ5mymY4yOZ+CYvsPqUbOFSw0aDM4y0tV7tiFxL/1XfXPNC6IPg==}
@@ -3968,6 +3968,9 @@ packages:
     peerDependencies:
       browserslist: '>= 4.21.0'
 
+  uqr@0.1.3:
+    resolution: {integrity: sha512-0rjE8iEJe4YmT9TOhwsZtqCMRLc5DXZUI2UEYUUg63ikBkqqE5EYWaI0etFe/5KUcmcYwLih2RND1kq+hrUJXA==}
+
   use-sync-external-store@1.6.0:
     resolution: {integrity: sha512-Pp6GSwGP/NrPIrxVFAIkOQeyw8lFenOHijQWkUTrDvrF4ALqylP2C/KCkeS9dpUM3KvYRQhna5vt7IL95+ZQ9w==}
     peerDependencies:
@@ -4888,13 +4891,13 @@ snapshots:
     dependencies:
       hono: 4.13.21
 
-  '@hot-updater/bsdiff@1.1.26': {}
+  '@hot-updater/bsdiff@1.2.7': {}
 
-  '@hot-updater/cli-tools@1.1.26(kysely@0.29.3)':
+  '@hot-updater/cli-tools@1.2.7(kysely@0.29.3)':
     dependencies:
-      '@hot-updater/plugin-core': 1.1.26
-      '@hot-updater/protocol': 1.1.26
-      '@hot-updater/server': 1.1.26(kysely@0.29.3)
+      '@hot-updater/plugin-core': 1.2.7
+      '@hot-updater/protocol': 1.2.7
+      '@hot-updater/server': 1.2.7(kysely@0.29.3)
       oxc-parser: 0.141.0
       oxc-transform: 0.141.0
       unconfig: 7.5.0
@@ -4904,13 +4907,13 @@ snapshots:
       - kysely
       - mongodb
 
-  '@hot-updater/cloudflare@1.1.26(kysely@0.29.3)':
+  '@hot-updater/cloudflare@1.2.7(kysely@0.29.3)':
     dependencies:
-      '@hot-updater/cli-tools': 1.1.26(kysely@0.29.3)
-      '@hot-updater/plugin-core': 1.1.26
-      '@hot-updater/protocol': 1.1.26
-      '@hot-updater/server': 1.1.26(kysely@0.29.3)
-      '@hot-updater/storage-s3': 1.1.26
+      '@hot-updater/cli-tools': 1.2.7(kysely@0.29.3)
+      '@hot-updater/plugin-core': 1.2.7
+      '@hot-updater/protocol': 1.2.7
+      '@hot-updater/server': 1.2.7(kysely@0.29.3)
+      '@hot-updater/storage-s3': 1.2.7
       cloudflare: 4.2.0
       hono: 4.13.21
       uuidv7: 1.2.1
@@ -4921,14 +4924,14 @@ snapshots:
       - kysely
       - mongodb
 
-  '@hot-updater/console@1.1.26(patch_hash=ca5a88dcea3980c3c216f66f36b713f00411894f546755d44a030e5c41473475)(@hot-updater/cli-tools@1.1.26(kysely@0.29.3))(@neodrag/core@3.0.0-next.11)(@tanstack/query-core@5.104.0)(@tanstack/router-core@1.171.37)(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(chokidar@5.0.0)(csstype@3.2.3)(dotenv@17.4.2)(esbuild@0.28.1)(jiti@2.7.0)(kysely@0.29.3)(react-dom@19.2.7(react@19.2.7))(react-is@19.2.8)(react@19.2.7)(redux@5.0.1)(rolldown@1.1.4)(solid-js@1.9.15)(typescript@6.0.3)(vite@8.0.8(@types/node@25.9.4)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.0))(wrangler@4.129.0)':
+  '@hot-updater/console@1.2.7(patch_hash=ca5a88dcea3980c3c216f66f36b713f00411894f546755d44a030e5c41473475)(@hot-updater/cli-tools@1.2.7(kysely@0.29.3))(@neodrag/core@3.0.0-next.11)(@tanstack/query-core@5.104.0)(@tanstack/router-core@1.171.37)(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(chokidar@5.0.0)(csstype@3.2.3)(dotenv@17.4.2)(esbuild@0.28.1)(jiti@2.7.0)(kysely@0.29.3)(react-dom@19.2.7(react@19.2.7))(react-is@19.2.8)(react@19.2.7)(redux@5.0.1)(rolldown@1.1.4)(solid-js@1.9.15)(typescript@6.0.3)(vite@8.0.8(@types/node@25.9.4)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.0))(wrangler@4.129.0)':
     dependencies:
       '@base-ui/react': 1.7.0(@types/react@19.2.17)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       '@fontsource-variable/inter': 5.3.0
-      '@hot-updater/bsdiff': 1.1.26
-      '@hot-updater/plugin-core': 1.1.26
-      '@hot-updater/protocol': 1.1.26
-      '@hot-updater/server': 1.1.26(kysely@0.29.3)
+      '@hot-updater/bsdiff': 1.2.7
+      '@hot-updater/plugin-core': 1.2.7
+      '@hot-updater/protocol': 1.2.7
+      '@hot-updater/server': 1.2.7(kysely@0.29.3)
       '@tailwindcss/vite': 4.3.3(vite@8.0.8(@types/node@25.9.4)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.0))
       '@tanstack/react-devtools': 0.10.10(@neodrag/core@3.0.0-next.11)(@types/react-dom@19.2.3(@types/react@19.2.17))(@types/react@19.2.17)(csstype@3.2.3)(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(solid-js@1.9.15)
       '@tanstack/react-query': 5.104.0(react@19.2.7)
@@ -4952,10 +4955,11 @@ snapshots:
       tailwind-merge: 3.6.0
       tailwindcss: 4.3.3
       tw-animate-css: 1.4.0
+      uqr: 0.1.3
       verkit: 0.4.0
       vite: 8.0.8(@types/node@25.9.4)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.0)
     optionalDependencies:
-      '@hot-updater/cli-tools': 1.1.26(kysely@0.29.3)
+      '@hot-updater/cli-tools': 1.2.7(kysely@0.29.3)
     transitivePeerDependencies:
       - '@azure/app-configuration'
       - '@azure/cosmos'
@@ -5027,50 +5031,50 @@ snapshots:
       - xml2js
       - zephyr-agent
 
-  '@hot-updater/plugin-api-keys@1.1.26(@hot-updater/plugin-core@1.1.26)':
+  '@hot-updater/plugin-api-keys@1.2.7(@hot-updater/plugin-core@1.2.7)':
     dependencies:
-      '@hot-updater/plugin-core': 1.1.26
+      '@hot-updater/plugin-core': 1.2.7
 
-  '@hot-updater/plugin-core@1.1.26':
+  '@hot-updater/plugin-core@1.2.7':
     dependencies:
-      '@hot-updater/protocol': 1.1.26
+      '@hot-updater/protocol': 1.2.7
       es-toolkit: 1.51.0
       mime: 4.1.0
       verkit: 0.4.0
 
-  '@hot-updater/plugin-insights@1.1.26(@hot-updater/plugin-core@1.1.26)':
+  '@hot-updater/plugin-insights@1.2.7(@hot-updater/plugin-core@1.2.7)':
     dependencies:
-      '@hot-updater/protocol': 1.1.26
+      '@hot-updater/protocol': 1.2.7
     optionalDependencies:
-      '@hot-updater/plugin-core': 1.1.26
+      '@hot-updater/plugin-core': 1.2.7
 
-  '@hot-updater/plugin-remote-config@1.1.26(@hot-updater/plugin-core@1.1.26)':
+  '@hot-updater/plugin-remote-config@1.2.7(@hot-updater/plugin-core@1.2.7)':
     dependencies:
-      '@hot-updater/protocol': 1.1.26
+      '@hot-updater/protocol': 1.2.7
       verkit: 0.4.0
     optionalDependencies:
-      '@hot-updater/plugin-core': 1.1.26
+      '@hot-updater/plugin-core': 1.2.7
 
-  '@hot-updater/protocol@1.1.26': {}
+  '@hot-updater/protocol@1.2.7': {}
 
-  '@hot-updater/server@1.1.26(kysely@0.29.3)':
+  '@hot-updater/server@1.2.7(kysely@0.29.3)':
     dependencies:
-      '@hot-updater/plugin-api-keys': 1.1.26(@hot-updater/plugin-core@1.1.26)
-      '@hot-updater/plugin-core': 1.1.26
-      '@hot-updater/plugin-insights': 1.1.26(@hot-updater/plugin-core@1.1.26)
-      '@hot-updater/plugin-remote-config': 1.1.26(@hot-updater/plugin-core@1.1.26)
-      '@hot-updater/protocol': 1.1.26
+      '@hot-updater/plugin-api-keys': 1.2.7(@hot-updater/plugin-core@1.2.7)
+      '@hot-updater/plugin-core': 1.2.7
+      '@hot-updater/plugin-insights': 1.2.7(@hot-updater/plugin-core@1.2.7)
+      '@hot-updater/plugin-remote-config': 1.2.7(@hot-updater/plugin-core@1.2.7)
+      '@hot-updater/protocol': 1.2.7
       rou3: 0.7.9
       verkit: 0.4.0
     optionalDependencies:
       kysely: 0.29.3
 
-  '@hot-updater/storage-s3@1.1.26':
+  '@hot-updater/storage-s3@1.2.7':
     dependencies:
       '@aws-sdk/client-s3': 3.1066.0
       '@aws-sdk/lib-storage': 3.1066.0(@aws-sdk/client-s3@3.1066.0)
       '@aws-sdk/s3-request-presigner': 3.1066.0
-      '@hot-updater/plugin-core': 1.1.26
+      '@hot-updater/plugin-core': 1.2.7
 
   '@iarna/toml@2.2.5': {}
 
@@ -7951,6 +7955,8 @@ snapshots:
       browserslist: 4.28.5
       escalade: 3.2.0
       picocolors: 1.1.1
+
+  uqr@0.1.3: {}
 
   use-sync-external-store@1.6.0(react@19.2.7):
     dependencies:
