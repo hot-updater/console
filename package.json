@@ -21,19 +21,19 @@
     "test:node": "node scripts/smoke-console.mjs node"
   },
   "dependencies": {
-    "@hot-updater/console": "1.1.26",
-    "@hot-updater/server": "1.1.26",
+    "@hot-updater/console": "1.2.13",
+    "@hot-updater/server": "1.2.13",
     "better-auth": "^1.6.23",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
   },
   "devDependencies": {
-    "@hot-updater/cloudflare": "1.1.26",
+    "@hot-updater/cloudflare": "1.2.13",
     "@types/node": "^25.5.0",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.0",
     "typescript": "^6.0.2",
-    "vite": "8.0.8",
+    "vite": "8.4.6",
     "vitest": "4.1.4",
     "wrangler": "4.129.0"
   },

@@ -1,5 +1,5 @@
 diff --git a/src/components/ConsoleAccessPage.tsx b/src/components/ConsoleAccessPage.tsx
-index bfa4f496858e4dcca9d69d39b0c5da749270e461..b123292d92fdfdeb301c70df200568655acc98c7 100644
+index 1111111..2222222 100644
 --- a/src/components/ConsoleAccessPage.tsx
 +++ b/src/components/ConsoleAccessPage.tsx
 @@ -10,9 +10,21 @@ type ConsoleAccessPageProps = {
@@ -26,8 +26,8 @@ index bfa4f496858e4dcca9d69d39b0c5da749270e461..b123292d92fdfdeb301c70df20056865
 +  },
  };
  
- export function ConsoleAccessPage({
-@@ -100,16 +112,24 @@ export function ConsoleAccessPage({
+ /** A path on this console, or the root for anything that could leave it. */
+@@ -146,16 +158,24 @@ export function ConsoleAccessPage({
            <div className="grid gap-2">
              {providers.map((provider) => (
                <Button
